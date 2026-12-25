@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      React exercise chapiter 1
+    </title>
+  </head>
+  <body>
+
+    <div class="js-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+      const container = document.querySelector('.js-container');
+      // 1f.
+      const shippingCost = 5;
+      const productCost = 10 + 2 * 8;
+      const paragraph = (
+        <div>
+          <p>Product cost: ${productCost}</p>
+          <p>Shipping cost: ${shippingCost}</p>
+          <p>Total cost: ${shippingCost + productCost}</p>
+          <button>Place your order</button>
+        </div>
+      );
+      ReactDOM.createRoot(container).render(paragraph);
+    </script>
+  </body>
+</html>
