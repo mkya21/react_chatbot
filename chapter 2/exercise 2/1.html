@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Exercise 2
+    </title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+
+    <script type="text/babel">
+      // 2a.
+      // 2b.
+      // 2c.
+      // 2d.
+
+      function LoginForm(props) {
+        return (
+          <>
+          <div>
+            <input placeholder="Email" />
+          </div>
+          <div>
+            <input placeholder="Password" type="password" />
+          </div>
+          <button>
+            Login
+          </button>
+          <button>
+            Sign up
+          </button>
+          </>
+        );
+      }
+
+      function App() {
+        return (<>
+                  <p>
+                    Hello, welcome in my website
+                  </p>
+                  <LoginForm />
+                </>);
+      }
+
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(<App />);
+    </script>
+  </body>
+</html>

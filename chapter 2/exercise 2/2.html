@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      Exercise 2
+    </title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+
+    <script type="text/babel">
+      // 2f. 2g. 2h.
+      function ProductDetails({nameProduct, priceProduct, discountPrice}) {
+        return (
+          <>
+            <p>
+              {nameProduct}
+            </p>
+            {discountPrice && <p><del>Price: {priceProduct}</del></p>}
+            {!discountPrice && <p>Price: {priceProduct}</p>}
+            {discountPrice && <p>Discount price: {discountPrice}</p>}
+            <button>
+              Add to cart
+            </button>
+          </>
+        );
+      }
+
+      // 2e.
+      function App() {
+        return (
+          <>
+            <ProductDetails nameProduct="Cotton socks" priceProduct="10.90" discountPrice="5.45" />
+            <ProductDetails nameProduct="Tenis balls" priceProduct="6.00" discountPrice="" />
+            <ProductDetails nameProduct="Plain T-Shirt" priceProduct="7.99" discountPrice="" />
+          </>
+        );
+      }
+
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(<App />);
+    </script>
+  </body>
+</html>
